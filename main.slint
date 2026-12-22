@@ -1,217 +1,59 @@
 // import "fonts/inter-regular.ttf";
 
-export component Demo inherits Window {
-    width: 1920px;
-    height: 1080px;
+export component Login inherits Window {
+    // width: 1920px;
+    // height: 1080px;
     background: transparent;
     Rectangle {
-        background: #000000;
+        background: @linear-gradient(0deg, #000000 0%, #26071B 100%);
         clip: true;
+
+
+
         Rectangle {
+            x: 0px;
+            y: root.height * 0.2;
+            width: 100%;
+            height: 1px;
+            background: #ffffff;
+
+            drop-shadow-color: #ffffff60;
+            drop-shadow-offset-x: 0px;
+            drop-shadow-offset-y: 6px;
+            drop-shadow-blur: 16px;
+            drop-shadow-spread: 0px;
+        }
+
+        Rectangle {
+            x: 0px;
+            y: root.height * 0.8;
+            width: 100%;
+            height: 1px;
+            background: #ffffff;
+
+            drop-shadow-color: #ffffff60;
+            drop-shadow-offset-x: 0px;
+            drop-shadow-offset-y: 6px;
+            drop-shadow-blur: 16px;
+            drop-shadow-spread: 0px;
+        }
+
+        HorizontalLayout {
             x: 103px;
-            y: 942px;
-            width: 1715px;
-            height: 60px;
-            clip: true;
-            FlexboxLayout {
-                flex-wrap: no-wrap;
-                alignment: space-between;
-                cross-axis-alignment: center;
-                Rectangle {
-                    width: 655px;
-                    preferred-height: 60px;
-                    min-height: 0px;
-                    cross-axis-self-alignment: stretch;
-                    vertical-stretch: 0;
-                    FlexboxLayout {
-                        flex-wrap: no-wrap;
-                        spacing: 16px;
-                        cross-axis-alignment: center;
-                        Rectangle {
-                            width: 497px;
-                            height: 34px;
-                            figma-overflow-1-measure := Text {
-                                x: 0px;
-                                y: 0px;
-                                width: parent.width;
-                                height: parent.height;
-                                opacity: 0;
-                                color: #FFFFFF;
-                                text: "Sunday, December 2026";
-                                font-family: "Inter";
-                                font-size: 20px;
-                                font-weight: 400;
-                                horizontal-alignment: left;
-                                vertical-alignment: center;
-                                wrap: word-wrap;
-                            }
-                            figma-overflow-1-single := Text {
-                                visible: figma-overflow-1-measure.preferred-height <= figma-overflow-1-single.preferred-height;
-                                width: parent.width + 2px * ceil(max(0px, self.preferred-width - parent.width) / 2px + 0);
-                                height: parent.height + 2px * ceil(max(0px, self.preferred-height - parent.height) / 2px + 0.091);
-                                x: (self.preferred-width - self.width) / 2;
-                                y: (parent.height - self.height) / 2;
-                                color: #FFFFFF;
-                                text: "Sunday, December 2026";
-                                font-family: "Inter";
-                                font-size: 20px;
-                                font-weight: 400;
-                                horizontal-alignment: center;
-                                vertical-alignment: center;
-                            }
-                            Text {
-                                visible: !(figma-overflow-1-measure.preferred-height <= figma-overflow-1-single.preferred-height);
-                                x: 0px;
-                                width: parent.width;
-                                height: parent.height + 2px * ceil(max(0px, figma-overflow-1-measure.preferred-height - parent.height) / 2px + 0.091);
-                                y: (parent.height - self.height) / 2;
-                                color: #FFFFFF;
-                                text: "Sunday, December 2026";
-                                font-family: "Inter";
-                                font-size: 20px;
-                                font-weight: 400;
-                                horizontal-alignment: left;
-                                vertical-alignment: center;
-                                wrap: word-wrap;
-                            }
-                        }
-                    }
-                }
-                Text {
-                    width: 147px;
-                    height: 34px;
-                    color: #FFFFFF;
-                    text: "25:00";
-                    font-family: "Inter";
-                    font-size: 20px;
-                    font-weight: 400;
-                    horizontal-alignment: right;
-                    vertical-alignment: center;
-                    wrap: word-wrap;
-                }
+            y: root.height * 0.8;
+            width: root.width - ( self.x * 2 );
+            height: 20%;
+
+            cross-axis-alignment: center;
+
+            Text {
+                text: "Sunday, December 2026";
             }
-        }
-        Rectangle {
-            x: 513px;
-            y: 490px;
-            width: 894px;
-            height: 100px;
-            FlexboxLayout {
-                flex-wrap: no-wrap;
-                spacing: 24px;
-                alignment: stretch;
-                cross-axis-alignment: center;
-                Rectangle {
-                    width: 100px;
-                    preferred-height: 100px;
-                    cross-axis-self-alignment: stretch;
-                    vertical-stretch: 0;
-                    Image {
-                        x: -13px;
-                        y: -13px;
-                        width: 126px;
-                        height: 126px;
-                        source: @image-url("assets/image-48a82895baef47db.png");
-                        image-fit: fill;
-                    }
-                }
-                Rectangle {
-                    preferred-width: 704px;
-                    min-width: 0px;
-                    horizontal-stretch: 1;
-                    preferred-height: 100px;
-                    min-height: 0px;
-                    cross-axis-self-alignment: stretch;
-                    vertical-stretch: 0;
-                    figma-overflow-2-measure := Text {
-                        x: 0px;
-                        y: 0px;
-                        width: parent.width;
-                        height: parent.height;
-                        opacity: 0;
-                        color: #FFFFFF;
-                        text: "emuchii";
-                        font-family: "Inter";
-                        font-size: 32px;
-                        font-weight: 400;
-                        horizontal-alignment: left;
-                        vertical-alignment: center;
-                        wrap: word-wrap;
-                    }
-                    figma-overflow-2-single := Text {
-                        visible: figma-overflow-2-measure.preferred-height <= figma-overflow-2-single.preferred-height;
-                        width: parent.width + 2px * ceil(max(0px, self.preferred-width - parent.width) / 2px + 10.364);
-                        height: parent.height + 2px * ceil(max(0px, self.preferred-height - parent.height) / 2px + 0);
-                        x: (self.preferred-width - self.width) / 2;
-                        y: (parent.height - self.height) / 2;
-                        color: #FFFFFF;
-                        text: "emuchii";
-                        font-family: "Inter";
-                        font-size: 32px;
-                        font-weight: 400;
-                        horizontal-alignment: center;
-                        vertical-alignment: center;
-                    }
-                    Text {
-                        visible: !(figma-overflow-2-measure.preferred-height <= figma-overflow-2-single.preferred-height);
-                        x: 0px;
-                        width: parent.width;
-                        height: parent.height + 2px * ceil(max(0px, figma-overflow-2-measure.preferred-height - parent.height) / 2px + 0);
-                        y: (parent.height - self.height) / 2;
-                        color: #FFFFFF;
-                        text: "emuchii";
-                        font-family: "Inter";
-                        font-size: 32px;
-                        font-weight: 400;
-                        horizontal-alignment: left;
-                        vertical-alignment: center;
-                        wrap: word-wrap;
-                    }
-                }
-                Rectangle {
-                    transform-rotation: -90deg;
-                    transform-origin: { x: 0px, y: 0px };
-                    width: 42px;
-                    height: 42px;
-                    clip: true;
-                    Image {
-                        x: 11px;
-                        y: 29px;
-                        width: 21px;
-                        height: 13px;
-                        source: @image-url("assets/image-444db424d57e7916.png");
-                        image-fit: fill;
-                        image-rendering: pixelated;
-                    }
-                }
-            }
-        }
-        Rectangle {
-            x: 0px;
-            y: 880px;
-            width: 1920px;
-            height: 0px;
-            Image {
-                x: 0px;
-                y: -17px;
-                width: 1920px;
-                height: 33px;
-                source: @image-url("assets/image-d020bd1eb64b5c02.png");
-                image-fit: fill;
-            }
-        }
-        Rectangle {
-            x: 0px;
-            y: 200px;
-            width: 1920px;
-            height: 0px;
-            Image {
-                x: 0px;
-                y: -17px;
-                width: 1920px;
-                height: 33px;
-                source: @image-url("assets/image-d88b6ec663f4484c.png");
-                image-fit: fill;
+
+            Rectangle {}
+
+            Text {
+                text: "25:00";
             }
         }
     }
