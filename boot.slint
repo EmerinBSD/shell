@@ -1,0 +1,80 @@
+// import "fonts/inter-regular.ttf";
+
+export component Login inherits Window {
+    // width: 1920px;
+    // height: 1080px;
+    full-screen: true;
+    background: transparent;
+    Rectangle {
+        background: @linear-gradient(0deg, #A61E5B 0%, #DC4444 100%);
+        clip: true;
+
+        Image {
+            source: @image-url("assets/boot/fullscreen.png");
+            width: 100%;
+            height: 100%;
+            transform-scale: 1.0;
+
+            animate opacity {
+                duration: 1000ms;
+                easing: ease-in-circ;
+            }
+
+            animate transform-rotation {
+                duration: 1000ms;
+                easing: ease-in-circ;
+            }
+
+            animate transform-scale {
+                duration: 1000ms;
+                easing: ease-in-circ;
+            }
+
+            bootFadeTimer := Timer {
+                interval: 5s;
+                triggered() => {
+                    parent.opacity = 0;
+                    parent.transform-rotation = 45deg;
+                    parent.transform-scale = 2.0;
+                }
+            }
+        }
+
+        Image {
+            source: @image-url("assets/boot/animation.gif");
+            width: 100%;
+            height: 100%;
+
+            animate opacity {
+                duration: 1000ms;
+                easing: ease-in-out;
+            }
+
+            bootAnimTimer := Timer {
+                interval: 2s;
+                triggered() => {
+                    parent.opacity = 0;
+                }
+            }
+        }
+
+        HorizontalLayout {
+            x: 103px;
+            y: root.height * 0.8;
+            width: root.width - ( self.x * 2 );
+            height: 20%;
+
+            cross-axis-alignment: center;
+
+            Text {
+                text: "Sunday, December 2026";
+            }
+
+            Rectangle {}
+
+            Text {
+                text: "25:00";
+            }
+        }
+    }
+}
